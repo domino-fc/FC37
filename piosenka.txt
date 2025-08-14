@@ -6,10 +6,7 @@ zwrotka-2.txt
 
 refren-2.txt
 
-Krzyczeli żeśmy stumanieni
-Nie wierząc nam że chcieć to móc
-Laliśmy krew osamotnieni
-A z nami był nasz drogi wódz
+zwrotka-3.txt
 
 My Pierwsza Brygada
 Strzelecka gromada
