@@ -2,10 +2,7 @@ zwrotka-1.txt
 
 refren-1.txt
 
-O ileż mąk ileż cierpienia
-O ileż krwi przelanych łez
-Pomimo to nie ma zwątpienia
-Dodawał sił wędrówki kres
+zwrotka-2.txt
 
 My Pierwsza Brygada
 Strzelecka gromada
