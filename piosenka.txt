@@ -4,10 +4,7 @@ refren-1.txt
 
 zwrotka-2.txt
 
-My Pierwsza Brygada
-Strzelecka gromada
-Na stos rzuciliśmy nasz życia los
-Na stos na stos
+refren-2.txt
 
 Krzyczeli żeśmy stumanieni
 Nie wierząc nam że chcieć to móc
