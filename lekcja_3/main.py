@@ -63,7 +63,7 @@ for i in range(1, ilosc_elementow + 1):
     print("Podaj wagę elementu {} [kg]".format(i))
     waga_elementu = int(input())
 
-    if (waga_elementu > 1) and (waga_elementu < 10):
+    if (waga_elementu >= 1) and (waga_elementu <= 10):
         if (waga_elementow_w_paczce + waga_elementu) > MAX_WAGA_PACZKI:
             puste_kilogramy[aktualna_paczka] = MAX_WAGA_PACZKI - waga_elementow_w_paczce
             aktualna_paczka = aktualna_paczka + 1
